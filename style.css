@@ -1,0 +1,261 @@
+
+.hero {
+    background-color: #6F4E37;
+    color: white;
+    border: 5px solid #D2B48C;
+    padding: 20px;
+    height: 250px;
+
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    gap: 25px;               
+
+    text-align: center;        
+}
+
+.hero-content {
+    max-width: 450px;
+    flex: 1;
+    height: 50px
+}
+
+.hero img {
+    width: 200px;
+    height: auto;
+    flex-shrink: 0;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    padding: 30px;
+    background: #f8f5f2;
+}
+
+.item {
+    
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    content: fit-content;
+}
+
+.menu-layout {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    content: fit-content;
+    gap: 30px;
+}
+
+
+.menu-layout img {
+    width: 100%;
+    max-width: 300px;  
+    width: auto; 
+    height: 250px;       
+    border-radius: 10px;
+    max-width:40%;
+    flex-shrink: 0;
+
+}
+
+
+.pastry-layout {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    content: fit-content;
+    gap: 30px;
+}
+
+
+.pastry-layout img {
+    width: 100%;
+    max-width: 300px;  
+    width: auto; 
+    height: 250px;       
+    border-radius: 10px;
+    max-width:40%;
+    flex-shrink: 0;
+
+
+}
+
+.menu-items {
+    flex: 1;  
+    min-width: 0;
+}
+
+.pastry-items {
+    flex: 1;   
+    min-width: 0;
+}
+
+
+.item h1 {
+    color: #5c3d2e;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.item h2 {
+    color: #8b5e3c;
+    margin: 15px 0 10px;
+}
+
+.item p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.item ul {
+    padding-left: 20px;
+}
+
+.item li {
+    margin: 8px 0;
+    color: #333;
+}
+
+td {
+    padding: 8px;
+    border: 1px solid #000000;
+    text-align: left;
+}
+
+
+tr:hover {
+    background-color:burlywood;
+    cursor: pointer;
+}
+
+
+body {
+    position: relative;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+
+body::after {
+    content: "";
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 300px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 400'%3E%3Cpath fill='%23003366' fill-opacity='0.35' d='M0 250 C150 100 300 350 500 230 C700 100 850 330 1050 200 C1200 100 1350 260 1440 170 L1440 400 L0 400Z'/%3E%3Cpath fill='%23006699' fill-opacity='0.25' d='M0 300 C200 170 350 390 600 250 C800 120 1050 360 1440 220 L1440 400 L0 400Z'/%3E%3C/svg%3E");
+    background-size: cover;
+    background-position: bottom;
+    z-index: -1;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+}
+
+.navbar ul {
+    list-style-type: none;
+    background: rgba(40, 20, 10, 0.65);
+    backdrop-filter: blur(10px);
+
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 20px;
+}
+
+
+.navbar li {
+    margin: 0;
+}
+
+
+.navbar a {
+    color: #fff8e7;
+    text-decoration: none;
+
+    padding: 12px 20px;
+    display: block;
+
+    transition: 0.3s ease;
+}
+
+
+.navbar a:hover {
+    background: rgba(210, 180, 140, 0.35);
+    border-radius: 15px;
+}
+
+
+
+.calendar {
+    background: #f8f5f2;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.calendar-header {
+    text-align: center;
+    color: #6F4E37;
+    margin-bottom: 25px;
+}
+
+.days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 12px;
+}
+
+.day-name {
+    background: #6F4E37;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.date {
+    background: white;
+    min-height: 100px;
+    padding: 10px;
+    border-radius: 12px;
+    border: 2px solid #D2B48C;
+    transition: 0.3s;
+}
+
+
+.date h3 {
+    color: #6F4E37;
+    margin: 0;
+}
+
+.date p {
+    color: #555;
+    font-size: 0.9rem;
+}
+
+.empty {
+    background: transparent;
+}
